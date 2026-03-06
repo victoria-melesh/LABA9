@@ -1,0 +1,16 @@
+{
+  "teachers": [
+    {
+      "id": "ade8d560-2500-4161-859a-531c8bb11dd2",
+      "name": "Maria",
+      "age": 21,
+      "isWorking": true,
+      "groups": [
+        "T318",
+        "T319",
+        "T218"
+      ],
+      "workStarted": "09/01/2024, 14:00:00 PM"
+    }
+  ]
+}

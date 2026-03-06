@@ -1,0 +1,15 @@
+{
+  "students": [
+    {
+      "id": "a2a70ee1-49cc-45ff-a07b-f6c35f37736b",
+      "name": "Egor",
+      "course": 4,
+      "isWorking": false,
+      "subjects": [
+        "computer networks",
+        "DBM"
+      ],
+      "studyStarted": "09/01/2024"
+    }
+  ]
+}
